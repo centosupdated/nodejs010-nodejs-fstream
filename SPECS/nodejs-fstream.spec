@@ -3,7 +3,7 @@
 %{?nodejs_find_provides_and_requires}
 
 Name:       %{?scl_prefix}nodejs-fstream
-Version:    0.1.25
+Version:    1.0.3
 Release:    1%{?dist}
 Summary:    Advanced file system stream objects for Node.js
 License:    BSD
@@ -46,6 +46,10 @@ rm -rf %{buildroot}
 %doc LICENSE README.md examples
 
 %changelog
+* Fri Jan 09 2015 Tomas Hrcka <thrcka@redhat.com> - 1.0.3-1
+- New upstream release
+- Fix bogus date in first changelog entry
+
 * Thu Jan 16 2014 Tomas Hrcka <thrcka@redhat.com> - 0.1.25-1
 - New upstream release 0.1.25
 
@@ -96,5 +100,5 @@ rm -rf %{buildroot}
 * Thu Feb 09 2012 T.C. Hollingsworth <tchollingsworth@gmail.com> - 0.1.12-1
 - new upstream release 0.1.12
 
-* Sat Jan 21 2011 T.C. Hollingsworth <tchollingsworth@gmail.com> - 0.1.11-1
+* Fri Jan 21 2011 T.C. Hollingsworth <tchollingsworth@gmail.com> - 0.1.11-1
 - initial package
